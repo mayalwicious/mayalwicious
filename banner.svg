@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Jealene Mae Ranido - Full-Stack Developer">
+  <title>Jealene Mae Ranido - Full-Stack Developer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0810"/>
+      <stop offset="0.6" stop-color="#170c1a"/>
+      <stop offset="1" stop-color="#2b0d24"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#ffd1e8"/>
+      <stop offset="1" stop-color="#ff8fc7"/>
+    </linearGradient>
+    <linearGradient id="underline" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="620" y2="0">
+      <stop offset="0" stop-color="#FF69B4"/>
+      <stop offset="1" stop-color="#FF69B4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF69B4" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF69B4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FF69B4" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FF69B4" stroke-opacity="0.08"/>
+    </pattern>
+    <radialGradient id="fade" cx="0.5" cy="0.5" r="0.65">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="300" fill="url(#fade)"/>
+    </mask>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="300" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Ubuntu, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, 'Courier New', monospace; }
+
+    .orb-a { animation: driftA 16s ease-in-out infinite; }
+    .orb-b { animation: driftB 20s ease-in-out infinite; }
+    .orb-c { animation: driftC 18s ease-in-out infinite; }
+    @keyframes driftA { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(140px, 50px); } }
+    @keyframes driftB { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-160px, -40px); } }
+    @keyframes driftC { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(90px, -60px); } }
+
+    .grid { animation: pan 10s linear infinite; }
+    @keyframes pan { from { transform: translate(0, 0); } to { transform: translate(40px, 40px); } }
+
+    .star { animation: twinkle 3.2s ease-in-out infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.15; } 50% { opacity: 1; } }
+
+    .up1 { animation: rise 0.9s ease-out both; }
+    .up2 { animation: rise 0.9s ease-out 0.2s both; }
+    .up3 { animation: rise 0.9s ease-out 0.4s both; }
+    .up4 { animation: rise 0.9s ease-out 0.6s both; }
+    .up5 { animation: rise 1s ease-out 0.8s both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+    .cursor { animation: blink 1.05s steps(1) infinite; }
+    @keyframes blink { 50% { fill-opacity: 0; } }
+
+    .draw { stroke-dasharray: 540; stroke-dashoffset: 540; animation: draw 1.4s ease-out 0.6s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+
+    .beam { animation: sweep 5s linear infinite; }
+    @keyframes sweep { from { transform: translateX(-400px); } to { transform: translateX(1200px); } }
+
+    .float { animation: float 6s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <!-- background -->
+    <rect width="1200" height="300" fill="url(#bg)"/>
+
+    <!-- glowing orbs -->
+    <g filter="url(#blur)">
+      <circle class="orb-a" cx="180" cy="40" r="150" fill="#FF69B4" fill-opacity="0.32"/>
+      <circle class="orb-b" cx="1050" cy="280" r="170" fill="#9b4dff" fill-opacity="0.22"/>
+      <circle class="orb-c" cx="700" cy="330" r="130" fill="#ff8fc7" fill-opacity="0.18"/>
+      <circle class="orb-a" cx="950" cy="20" r="100" fill="#FF69B4" fill-opacity="0.16" style="animation-delay:-8s"/>
+    </g>
+
+    <!-- moving grid -->
+    <g mask="url(#gridMask)">
+      <rect class="grid" x="-40" y="-40" width="1280" height="380" fill="url(#grid)"/>
+    </g>
+
+    <!-- twinkling stars -->
+    <g fill="#ffd1e8">
+      <circle class="star" cx="60" cy="40" r="1.5"/>
+      <circle class="star" cx="330" cy="30" r="1.2" style="animation-delay:.6s"/>
+      <circle class="star" cx="520" cy="60" r="1.8" style="animation-delay:1.2s"/>
+      <circle class="star" cx="690" cy="28" r="1.3" style="animation-delay:2s"/>
+      <circle class="star" cx="760" cy="120" r="1.6" style="animation-delay:.3s"/>
+      <circle class="star" cx="735" cy="250" r="1.2" style="animation-delay:1.7s"/>
+      <circle class="star" cx="1160" cy="40" r="1.6" style="animation-delay:.9s"/>
+      <circle class="star" cx="1165" cy="265" r="1.3" style="animation-delay:2.4s"/>
+      <circle class="star" cx="40" cy="270" r="1.4" style="animation-delay:1.4s"/>
+      <circle class="star" cx="600" cy="280" r="1.5" style="animation-delay:2.8s"/>
+      <circle class="star" cx="450" cy="20" r="1.1" style="animation-delay:.2s"/>
+      <circle class="star" cx="790" cy="35" r="1.4" style="animation-delay:2.2s"/>
+    </g>
+
+    <!-- left: intro text -->
+    <g class="up1">
+      <text x="80" y="90" class="mono" font-size="17">
+        <tspan fill="#FF69B4">~/jealene</tspan><tspan fill="#a88a9b"> $ </tspan><tspan fill="#f3e6ee">whoami</tspan><tspan class="cursor" fill="#FF69B4"> █</tspan>
+      </text>
+    </g>
+
+    <g class="up2">
+      <text x="78" y="160" class="sans" font-size="62" font-weight="700" letter-spacing="-1" fill="url(#nameGrad)">Jealene Mae Ranido</text>
+    </g>
+
+    <path class="draw" d="M80 182 H620" stroke="url(#underline)" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <g class="up3">
+      <text x="80" y="222" class="sans" font-size="22" font-weight="600">
+        <tspan fill="#f3e6ee">Full-Stack Developer</tspan><tspan fill="#FF69B4">  ·  </tspan><tspan fill="#ffb3d9">UI/UX</tspan><tspan fill="#FF69B4">  ·  </tspan><tspan fill="#ffb3d9">Quality Assurance</tspan>
+      </text>
+    </g>
+
+    <g class="up4">
+      <text x="80" y="258" class="mono" font-size="14" fill="#a88a9b">BSIT  ·  Balingasag, Misamis Oriental, PH  ·  Open to OJT</text>
+    </g>
+
+    <!-- right: floating code card -->
+    <g class="up5">
+      <g class="float">
+        <rect x="810" y="55" width="320" height="190" rx="14" fill="#140b17" fill-opacity="0.88" stroke="#FF69B4" stroke-opacity="0.35"/>
+        <path d="M824 55 H1116 A14 14 0 0 1 1130 69 V89 H810 V69 A14 14 0 0 1 824 55 Z" fill="#1f1022"/>
+        <line x1="810" y1="89" x2="1130" y2="89" stroke="#FF69B4" stroke-opacity="0.2"/>
+        <circle cx="832" cy="72" r="5.5" fill="#FF69B4"/>
+        <circle cx="850" cy="72" r="5.5" fill="#ffa3cf"/>
+        <circle cx="868" cy="72" r="5.5" fill="#5c3850"/>
+        <text x="1114" y="76" class="mono" font-size="12" fill="#a88a9b" text-anchor="end">profile.ts</text>
+
+        <g class="mono" font-size="14">
+          <text x="826" y="118" fill="#5c3850">1</text>
+          <text x="826" y="140" fill="#5c3850">2</text>
+          <text x="826" y="162" fill="#5c3850">3</text>
+          <text x="826" y="184" fill="#5c3850">4</text>
+          <text x="826" y="206" fill="#5c3850">5</text>
+          <text x="826" y="228" fill="#5c3850">6</text>
+
+          <text x="850" y="118"><tspan fill="#FF69B4" font-weight="700">const</tspan><tspan fill="#ffffff"> dev</tspan><tspan fill="#c9b3c0"> = {</tspan></text>
+          <text x="850" y="140"><tspan fill="#e9d7e1">  name: </tspan><tspan fill="#d4b3ff">"Jealene"</tspan><tspan fill="#c9b3c0">,</tspan></text>
+          <text x="850" y="162"><tspan fill="#e9d7e1">  stack: </tspan><tspan fill="#d4b3ff">"Full-Stack"</tspan><tspan fill="#c9b3c0">,</tspan></text>
+          <text x="850" y="184"><tspan fill="#e9d7e1">  loves: </tspan><tspan fill="#c9b3c0">[</tspan><tspan fill="#d4b3ff">"UI/UX"</tspan><tspan fill="#c9b3c0">, </tspan><tspan fill="#d4b3ff">"QA"</tspan><tspan fill="#c9b3c0">],</tspan></text>
+          <text x="850" y="206"><tspan fill="#e9d7e1">  status: </tspan><tspan fill="#d4b3ff">"Open to OJT"</tspan><tspan fill="#c9b3c0">,</tspan></text>
+          <text x="850" y="228"><tspan fill="#c9b3c0">};</tspan></text>
+        </g>
+      </g>
+    </g>
+
+    <!-- sweeping light beam at the bottom -->
+    <rect class="beam" x="0" y="297" width="400" height="3" fill="url(#beam)"/>
+  </g>
+
+  <!-- frame border -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="20" fill="none" stroke="#FF69B4" stroke-opacity="0.25"/>
+</svg>
