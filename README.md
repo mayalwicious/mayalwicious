@@ -113,13 +113,11 @@ Working software isn't enough. It also has to be reliable and easy to use.
 
 <img src="https://streak-stats.demolab.com?user=mayalwicious&hide_border=true&border_radius=12&background=170c1a&ring=FF69B4&fire=FF69B4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF69B4&sideLabels=e9d7e1&dates=a88a9b&stroke=3a1f33" alt="GitHub Streak" />
 
-<!-- OPTIONAL SNAKE ANIMATION: remove these comment tags after the "Generate snake animation" workflow runs once
-<br/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayalwicious/mayalwicious/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/mayalwicious/mayalwicious/output/github-snake.svg" width="100%" alt="Contribution snake animation" />
 </picture>
--->
+
 
 </div>
 
