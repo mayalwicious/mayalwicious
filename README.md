@@ -8,7 +8,7 @@
 
 ### Full-Stack Developer | Web & Mobile Developer | UI/UX Enthusiast | QA Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=550&lines=Full-Stack+Developer;Web+%26+Mobile+Developer;UI%2FUX+Enthusiast;QA+Enthusiast;Always+Learning+%26+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=550&lines=Full-Stack+Developer;Web+Application+Developer;Mobile+Application+Developer;UI%2FUX+Enthusiast;QA+Enthusiast;Always+Learning+%26+Building" />
 
 *Building, creating, testing, and improving digital solutions.*
 
