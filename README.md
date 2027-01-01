@@ -108,8 +108,8 @@ Working software isn't enough. It also has to be reliable and easy to use.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mayalwicious&show_icons=true&hide_border=true&border_radius=12&bg_color=170c1a&title_color=FF69B4&icon_color=FF69B4&text_color=e9d7e1" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayalwicious&layout=compact&hide_border=true&border_radius=12&bg_color=170c1a&title_color=FF69B4&text_color=e9d7e1" alt="Top Languages" />
+<img height="165" src="./profile/stats.svg" alt="GitHub Stats" />
+<img height="165" src="./profile/top-langs.svg" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com?user=mayalwicious&hide_border=true&border_radius=12&background=170c1a&ring=FF69B4&fire=FF69B4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF69B4&sideLabels=e9d7e1&dates=a88a9b&stroke=3a1f33" alt="GitHub Streak" />
 
